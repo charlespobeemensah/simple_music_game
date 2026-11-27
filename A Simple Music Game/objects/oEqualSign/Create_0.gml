@@ -1,0 +1,15 @@
+mySign = "equals";
+activeSign = false;
+grayedOut = 0.08;
+opacity = grayedOut;
+image_alpha = grayedOut;
+moving = false;
+moveSpeed = 2;
+amountMoved = 0;
+moved = false;
+startingY = y;
+separationHeight = 96; // 1.5 * the sprite height
+outOfBoundsBuffer = 10;
+outOfBounds = (room_height / 2) + separationHeight + outOfBoundsBuffer;
+topBounds = (room_height / 2) - (separationHeight * 2);
+yBuffer = 10;
