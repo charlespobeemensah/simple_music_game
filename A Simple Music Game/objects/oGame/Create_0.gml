@@ -54,7 +54,7 @@ playerScore = 0;
 playerScoreIncremented = false;
 percentCorrect = 0;
 
-timerMax = 5;
+timerMax = 3;
 timer = timerMax;
 timerDone = false;
 

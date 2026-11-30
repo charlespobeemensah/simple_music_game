@@ -93,11 +93,11 @@ if (timerDone && keyboard_check_pressed(vk_space)) {
 	}
 }
 
-if ((level !=2 && questionNumber >= 6 && percentCorrect >= 0.75) && !levelIncremented) {
+if ((level !=2 &&  questionNumber >= 6 && percentCorrect >= 0.75) && !levelIncremented) {
 	level++;
 	levelIncremented = true;
 	levelChanged = true;
-	timerMax *= 2;
+	// timerMax *= 2;
 }
 
 // Level 2
